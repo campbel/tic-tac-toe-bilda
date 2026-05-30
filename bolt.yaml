@@ -1,0 +1,19 @@
+tools:
+  - nodejs: "22.0.0"
+
+up:
+  - npm install
+
+cmds:
+  dev:
+    desc: Start dev server
+    steps:
+      - npm run dev
+  build:
+    desc: Build for production
+    steps:
+      - npm run build
+  preview:
+    desc: Preview production build
+    steps:
+      - npm run preview
